@@ -1,2 +1,0 @@
-The asset handler module is the one that is responsible to register the assets/products which will be tracked.
-The products will carry information ablout the current holder (supplier, transport etc.), location (lat/long) and so on.
