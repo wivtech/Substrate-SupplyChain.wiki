@@ -9,4 +9,7 @@ This project is located in two GitHub repos, one for the [UI(frontend)](https://
 For an overview of the milestone 1 and a demo visit this [webpage](https://wivtech.github.io/Substrate-SupplyChain/)
 
 ## Backend
-Please visit [here](Supply-chain-backend.md) for more information.
+Please visit [here](https://github.com/wivtech/Substrate-SupplyChain/wiki/Supply-chain-backend) for more information.
+
+## UI
+Please visit [here](https://github.com/wivtech/Substrate-SupplyChain/wiki/Supply-chain-UI) for more information.
